@@ -13,6 +13,11 @@ class UsersController < ApplicationController
     end
   end
 
+  def show
+    @user = User.find(params[:id])
+    @post_images = @user.post_images
+  end
+
 private
  def user_params
     params.require(:user).permit(:name, :email_address, :password, :password_confirmation)
