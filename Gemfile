@@ -64,5 +64,5 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 
-  gem 'kaminari','~> 1.2.1'
+  gem 'kaminari','~> 1.3.3'
 end
